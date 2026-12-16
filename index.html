@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12372a" />
+    <title>Medica - Rekam Medis Elektronik</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%2312372a%22/><path d=%22M16 7v18M7 16h18%22 stroke=%22white%22 stroke-width=%224%22 stroke-linecap=%22round%22/></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M16 7v18M7 16h18" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span>Medica</span>
+        </div>
+
+        <nav class="nav-list" aria-label="Navigasi utama">
+          <button class="nav-item active" data-view="dashboard" type="button">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 13h6V4H4v9Zm0 7h6v-4H4v4Zm10 0h6v-9h-6v9Zm0-16v4h6V4h-6Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <span>Dashboard</span>
+          </button>
+          <button class="nav-item" data-view="patients" type="button">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M16 20v-1.5A3.5 3.5 0 0 0 12.5 15h-5A3.5 3.5 0 0 0 4 18.5V20M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7-1 2 2 3-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Data Pasien</span>
+          </button>
+          <button class="nav-item" data-view="appointments" type="button">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M7 3v4M17 3v4M3 10h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <span>Janji Temu</span>
+          </button>
+          <button class="nav-item" data-view="reports" type="button">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 20V10m5 10V4m6 16v-7m5 7V7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <span>Laporan</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <button class="nav-item" type="button" id="settingsButton">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.8 1.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2H9.2V20a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.4 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3.2 14H3v-4h.2a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.4 7l1.8-1.8.1.1a1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.6v-.2H15V4a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H21a1.7 1.7 0 0 0-1.6 1Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Pengaturan</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button class="menu-button" id="menuButton" type="button" aria-label="Buka menu">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <div class="topbar-actions">
+            <button class="icon-button" type="button" aria-label="Notifikasi">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="notification-dot"></span>
+            </button>
+            <div class="profile">
+              <div class="avatar">DR</div>
+              <div class="profile-copy">
+                <strong>dr. Rizky Ananda</strong>
+                <span>Dokter Umum</span>
+              </div>
+              <svg class="chevron" viewBox="0 0 24 24" fill="none"><path d="m7 10 5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+        </header>
+
+        <section class="page" id="dashboardView">
+          <div class="page-heading">
+            <div>
+              <p class="eyebrow" id="todayLabel">Senin, 16 Desember 2026</p>
+              <h1>Dashboard</h1>
+            </div>
+            <button class="primary-button" id="openFormButton" type="button">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              Tambah Pasien
+            </button>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card">
+              <div class="stat-icon green"><svg viewBox="0 0 24 24" fill="none"><path d="M16 20v-1.5A3.5 3.5 0 0 0 12.5 15h-5A3.5 3.5 0 0 0 4 18.5V20M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm8-2v6m-3-3h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <div><span>Total Pasien</span><strong id="totalPatients">248</strong><small><b>+12</b> bulan ini</small></div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon blue"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M7 3v4M17 3v4M3 10h18M8 15h3m2 0h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+              <div><span>Kunjungan Hari Ini</span><strong id="todayVisits">32</strong><small><b>8</b> menunggu</small></div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon orange"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div><span>Rata-rata Tunggu</span><strong>14 <em>menit</em></strong><small><b>-3</b> dari kemarin</small></div>
+            </article>
+          </div>
+
+          <article class="table-card">
+            <div class="table-toolbar">
+              <div>
+                <h2>Pasien Terbaru</h2>
+                <p>Daftar kunjungan pasien terakhir</p>
+              </div>
+              <div class="toolbar-actions">
+                <label class="search-box">
+                  <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  <input id="patientSearch" type="search" placeholder="Cari pasien..." autocomplete="off" />
+                </label>
+                <button class="filter-button" type="button" id="filterButton">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16M7 12h10m-7 6h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  Filter
+                </button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Pasien</th><th>No. Rekam Medis</th><th>Tanggal Lahir</th><th>Status</th><th>Kunjungan Terakhir</th><th></th></tr>
+                </thead>
+                <tbody id="patientTableBody"></tbody>
+              </table>
+            </div>
+            <div class="table-footer">
+              <span id="tableCount">Menampilkan 5 dari 248 pasien</span>
+              <div class="pagination">
+                <button type="button" aria-label="Halaman sebelumnya">‹</button>
+                <button class="active" type="button">1</button>
+                <button type="button">2</button>
+                <button type="button">3</button>
+                <button type="button" aria-label="Halaman berikutnya">›</button>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="page hidden" id="patientsView">
+          <div class="page-heading"><div><p class="eyebrow">Daftar lengkap</p><h1>Data Pasien</h1></div></div>
+          <article class="table-card"><div class="table-toolbar"><div><h2>Semua Pasien</h2><p>Kelola data rekam medis pasien</p></div></div><div class="table-wrap"><table><thead><tr><th>Pasien</th><th>No. Rekam Medis</th><th>Tanggal Lahir</th><th>Status</th><th>Kunjungan Terakhir</th><th></th></tr></thead><tbody id="allPatientTableBody"></tbody></table></div></article>
+        </section>
+
+        <section class="page hidden empty-page" id="appointmentsView">
+          <div class="empty-icon">📅</div><h1>Janji Temu</h1><p>Belum ada jadwal kunjungan terdaftar.</p>
+        </section>
+        <section class="page hidden empty-page" id="reportsView">
+          <div class="empty-icon">📊</div><h1>Laporan</h1><p>Ringkasan laporan akan tersedia di sini.</p>
+        </section>
+      </main>
+    </div>
+
+    <div class="modal-backdrop" id="patientModal" aria-hidden="true">
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+        <div class="modal-header">
+          <div><p class="eyebrow">Registrasi</p><h2 id="formTitle">Tambah Data Pasien</h2></div>
+          <button class="close-button" id="closeModalButton" type="button" aria-label="Tutup">&times;</button>
+        </div>
+        <form id="patientForm">
+          <div class="form-grid">
+            <label class="field span-2">Nama Lengkap <input name="name" type="text" placeholder="Contoh: Ahmad Fauzi" required /></label>
+            <label class="field">Nomor Rekam Medis <input name="recordNumber" type="text" placeholder="RM-2026-001" required /></label>
+            <label class="field">Tanggal Lahir <input name="birthDate" type="date" required /></label>
+            <label class="field">Jenis Kelamin
+              <select name="gender" required><option value="">Pilih jenis kelamin</option><option>Laki-laki</option><option>Perempuan</option></select>
+            </label>
+            <label class="field">Status
+              <select name="status" required><option value="">Pilih status</option><option>Selesai</option><option>Menunggu</option><option>Dalam Pemeriksaan</option></select>
+            </label>
+            <label class="field span-2">Alamat <input name="address" type="text" placeholder="Alamat lengkap pasien" /></label>
+            <label class="field">Nomor Telepon <input name="phone" type="tel" placeholder="08xxxxxxxxxx" /></label>
+            <label class="field">Golongan Darah
+              <select name="bloodType"><option value="">Pilih</option><option>A</option><option>B</option><option>AB</option><option>O</option></select>
+            </label>
+            <label class="field span-2">Keluhan Utama <textarea name="complaint" rows="3" placeholder="Tuliskan keluhan utama pasien"></textarea></label>
+          </div>
+          <div class="modal-actions">
+            <button class="secondary-button" id="cancelButton" type="button">Batal</button>
+            <button class="primary-button" type="submit">Simpan Pasien</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <span class="toast-check">✓</span>
+      <div><strong>Pasien berhasil disimpan</strong><small>Data telah ditambahkan ke sistem</small></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
